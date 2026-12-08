@@ -1,0 +1,3970 @@
+{
+  "runStartedAt": "2026-12-08T21:51:12.613797+00:00",
+  "runCompletedAt": "2026-12-08T22:48:05.974126+00:00",
+  "status": "completed",
+  "runType": "continuous automated real public-source scouting run",
+  "passesCompleted": 5,
+  "countriesScouted": [
+    "Belgium",
+    "Netherlands",
+    "France",
+    "Germany",
+    "Spain",
+    "Portugal",
+    "Italy",
+    "England",
+    "Turkey",
+    "Japan",
+    "South Korea",
+    "India",
+    "Saudi Arabia",
+    "Australia",
+    "New Zealand",
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Ecuador",
+    "South Africa",
+    "Nigeria",
+    "Ghana",
+    "Morocco",
+    "Egypt",
+    "Mexico",
+    "Canada",
+    "United States",
+    "Costa Rica",
+    "Uruguay",
+    "Paraguay",
+    "Peru",
+    "Bolivia",
+    "Venezuela",
+    "Switzerland",
+    "Austria",
+    "Denmark",
+    "Sweden",
+    "Norway",
+    "Poland",
+    "Czechia",
+    "Croatia",
+    "Serbia",
+    "Greece",
+    "Romania",
+    "Ukraine",
+    "Georgia",
+    "Israel",
+    "Qatar",
+    "United Arab Emirates",
+    "Thailand",
+    "Indonesia",
+    "Malaysia",
+    "Vietnam",
+    "China",
+    "Iran",
+    "Iraq",
+    "Uzbekistan",
+    "Kazakhstan",
+    "Cameroon",
+    "Senegal",
+    "Ivory Coast",
+    "Algeria",
+    "Tunisia",
+    "Kenya",
+    "Tanzania",
+    "Zambia",
+    "Zimbabwe",
+    "Fiji",
+    "Papua New Guinea",
+    "Samoa",
+    "Tonga"
+  ],
+  "candidatesScreened": 102,
+  "approvedPlayers": [
+    {
+      "id": "official:wikidata:Q133189496",
+      "name": "Antonio Arena",
+      "age": 17,
+      "club": "AS Roma",
+      "position": "forward",
+      "nationality": "Italy",
+      "country": "Italy",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:06:44.602561+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q139244033",
+      "name": "Samuel Wiafe",
+      "age": 18,
+      "club": "Genoa CFC",
+      "position": "midfielder",
+      "nationality": "Italy",
+      "country": "Italy",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:07:47.086792+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q140937305",
+      "name": "Shin Miidera",
+      "age": 16,
+      "club": "Yokohama F. Marinos",
+      "position": null,
+      "nationality": "Japan",
+      "country": "Japan",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:17:04.154052+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent"
+        ],
+        "checkCount": 6,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": false
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q130463692",
+      "name": "Atsuro Takahashi",
+      "age": 17,
+      "club": "Urawa Red Diamonds",
+      "position": "defender",
+      "nationality": "Japan",
+      "country": "Japan",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:18:33.236237+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q130463769",
+      "name": "Masanobu Yoshida",
+      "age": 17,
+      "club": "Urawa Red Diamonds",
+      "position": "midfielder",
+      "nationality": "Japan",
+      "country": "Japan",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:18:55.378879+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q130492077",
+      "name": "Ibuki Vincent Junior Ejike",
+      "age": 17,
+      "club": "Sagan Tosu",
+      "position": "goalkeeper",
+      "nationality": "Japan",
+      "country": "Japan",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:19:16.314419+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q136297677",
+      "name": "Yiğit Baynazoğlu",
+      "age": 16,
+      "club": "Sivasspor",
+      "position": null,
+      "nationality": "Turkey",
+      "country": "Turkey",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:23:30.381099+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent"
+        ],
+        "checkCount": 6,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": false
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q138003313",
+      "name": "Oğuzhan Yurtdaş",
+      "age": 16,
+      "club": "Manisa FK",
+      "position": null,
+      "nationality": "Turkey",
+      "country": "Turkey",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:23:52.815144+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent"
+        ],
+        "checkCount": 6,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": false
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q126884637",
+      "name": "Santino Crego",
+      "age": 18,
+      "club": "Estudiantes de La Plata",
+      "position": "forward",
+      "nationality": "Argentina",
+      "country": "Argentina",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:27:01.074377+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q136396797",
+      "name": "Matías Magdaleno",
+      "age": 19,
+      "club": "Estudiantes de La Plata",
+      "position": "defender",
+      "nationality": "Argentina",
+      "country": "Argentina",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:27:42.901698+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q125215803",
+      "name": "Benjamín Sagüés Barreiro",
+      "age": 19,
+      "club": "Estudiantes de La Plata",
+      "position": null,
+      "nationality": "Argentina",
+      "country": "Argentina",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:28:03.775349+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent"
+        ],
+        "checkCount": 6,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": false
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q126973179",
+      "name": "Mathew Baker",
+      "age": 17,
+      "club": "Melbourne City FC",
+      "position": "defender",
+      "nationality": "Australia",
+      "country": "Australia",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:29:06.858614+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q126284348",
+      "name": "Jayden Necovski",
+      "age": 18,
+      "club": "Melbourne City FC",
+      "position": "centre-back",
+      "nationality": "Australia",
+      "country": "Australia",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:30:31.408699+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q134931872",
+      "name": "Jeremy Foo",
+      "age": 19,
+      "club": "Auckland City FC",
+      "position": "midfielder",
+      "nationality": "New Zealand",
+      "country": "New Zealand",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:32:15.760401+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q131342038",
+      "name": "David Miguel",
+      "age": 19,
+      "club": "Cuiabá Esporte Clube",
+      "position": "attacking midfielder",
+      "nationality": "Brazil",
+      "country": "Brazil",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:40:25.657157+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q125454038",
+      "name": "Martín Mundaca",
+      "age": 19,
+      "club": "Coquimbo Unido",
+      "position": null,
+      "nationality": null,
+      "country": "Chile",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:41:07.217008+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent"
+        ],
+        "checkCount": 6,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": false
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "official:wikidata:Q141494213",
+      "name": "Hervin Goyes",
+      "age": 20,
+      "club": "Deportivo Pasto",
+      "position": "defender",
+      "nationality": "Colombia",
+      "country": "Colombia",
+      "sources": [
+        "Transfermarkt",
+        "Wikidata"
+      ],
+      "verification": {
+        "status": "verified",
+        "checkedAt": "2026-12-08T22:44:35.417632+00:00",
+        "checksPassed": [
+          "1_identity",
+          "2_age_13_23",
+          "3_current_club_wikidata",
+          "4_club_and_country",
+          "5_independent_player_profile",
+          "6_current_club_independent",
+          "7_essential_profile_fields_available"
+        ],
+        "checkCount": 7,
+        "mainControlCount": 7,
+        "controls": {
+          "1_identity": true,
+          "2_age_13_23": true,
+          "3_current_club_wikidata": true,
+          "4_club_and_country": true,
+          "5_independent_player_profile": true,
+          "6_current_club_independent": true,
+          "7_essential_profile_fields_available": true
+        },
+        "hardConflict": false,
+        "additionalEvidence": {
+          "sourceErrors": [
+            {
+              "source": "Sofascore",
+              "errorType": "HTTPError",
+              "error": "HTTP Error 403: challenge"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "rejectedPlayers": [],
+  "runnerErrors": [
+    {
+      "stage": "discovery",
+      "countries": [
+        "Belgium",
+        "Netherlands",
+        "France",
+        "Germany"
+      ],
+      "errorType": "TimeoutError",
+      "error": "The read operation timed out"
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138856529",
+      "name": "Esad Deniz",
+      "club": "Juventus F.C. Next Gen",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136872636",
+      "name": "Giulia Galli",
+      "club": "A.S. Roma Women",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496763",
+      "name": "Noé Maël Tagne",
+      "club": "Hellas Verona FC",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496735",
+      "name": "Danilo Busiello",
+      "club": "Empoli FC",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141569137",
+      "name": "Q141569137",
+      "club": "Santarcangelo Calcio",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496761",
+      "name": "Pietro Arnaboldi",
+      "club": "Modena F.C.",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135409315",
+      "name": "Oliver Odell",
+      "club": "Q20053389",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141271456",
+      "name": "Vlad",
+      "club": "F.C. Paços de Ferreira",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135946325",
+      "name": "Q135946325",
+      "club": "S.C. Braga",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136465151",
+      "name": "Thaís Lima",
+      "club": "S.L. Benfica (women)",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141961938",
+      "name": "João Trovisco",
+      "club": "S.C. Braga",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135409294",
+      "name": "Oliver Guerreiro",
+      "club": "Imortal DC",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135101604",
+      "name": "Tommy Marqués",
+      "club": "S.C. Braga",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496732",
+      "name": "Bernardo Conde",
+      "club": "AVS Futebol SAD",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141223817",
+      "name": "Mayssa Baha",
+      "club": "FC Barcelona B",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141223758",
+      "name": "Carolina Ferrera",
+      "club": "FC Barcelona B",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141242466",
+      "name": "Elena Vizuete",
+      "club": "FC Barcelona B",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141903036",
+      "name": "Q141903036",
+      "club": "Deportivo de La Coruña Women",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136334543",
+      "name": "Sujit Singh",
+      "club": "Mohammedan Sporting Club",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q96094181",
+      "name": "Bikash Yumnam",
+      "club": "Indian Arrows",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q59656505",
+      "name": "Gurkirat Singh",
+      "club": "Indian Arrows",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q85690498",
+      "name": "Alfred Lalroutsang",
+      "club": "NorthEast United FC",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141708901",
+      "name": "Kou Kadowaki",
+      "club": "Nippon TV Tokyo Verdy Beleza",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134396766",
+      "name": "Runa Sumiya",
+      "club": "JEF United Chiba Ladies",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q140366344",
+      "name": "Arisu Ota",
+      "club": "INAC Kobe Leonessa",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q142075231",
+      "name": "Anthony Udemba Motosuna",
+      "club": "Kashima Antlers",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141504542",
+      "name": "Shin Ji-seop",
+      "club": "FC Seoul",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126683866",
+      "name": "Yoon Do-young",
+      "club": "Daejeon Hana Citizen FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126684328",
+      "name": "Yang Min-hyuk",
+      "club": "Gangwon FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q139941124",
+      "name": "Uh Dam",
+      "club": "Bucheon FC 1995",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126684442",
+      "name": "Jin Tae-ho",
+      "club": "Jeonbuk Hyundai Motors FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q128580177",
+      "name": "Kim Yoo-sung",
+      "club": "Gangwon FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q117277515",
+      "name": "Kim Ji-soo",
+      "club": "Seongnam FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138308037",
+      "name": "Ali Aras Şenyurt",
+      "club": "Sarıyer G.K.",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138003324",
+      "name": "Mehmet Faruk Canpolat",
+      "club": "Çankaya FK",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136750215",
+      "name": "Yağız Akcan",
+      "club": "Nazilli Belediyespor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136750213",
+      "name": "Eren Mert Karadağ",
+      "club": "Nazilli Belediyespor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138106854",
+      "name": "Ahmet Akif İnci",
+      "club": "Esenler Erokspor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138003310",
+      "name": "Şahan Aslan",
+      "club": "Van Büyükşehir Belediyespor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126043751",
+      "name": "Mateo Apolonio Berruezo",
+      "club": "Deportivo Riestra",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q140078744",
+      "name": "Q140078744",
+      "club": "Club Atlético River Plate",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q137883472",
+      "name": "Giovanni Baroni",
+      "club": "Talleres de Córdoba",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q116046410",
+      "name": "Julieta Martínez",
+      "club": "Club Atlético Lanús women",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q116254155",
+      "name": "Constanza Jacquet",
+      "club": "Club Atlético Independiente Women",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136772396",
+      "name": "Willa Pearson",
+      "club": "Sydney FC",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q139881655",
+      "name": "Rubi Sullivan",
+      "club": "Sydney FC",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q132177890",
+      "name": "Amlani Tatu",
+      "club": "Adelaide United Football Club",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q139882170",
+      "name": "Georgia Ritchie",
+      "club": "Canberra United FC",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q133105064",
+      "name": "Lucas Herrington",
+      "club": "Australia men's national soccer team",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138000112",
+      "name": "Pia Vlok",
+      "club": "Central United F.C.",
+      "country": "New Zealand",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136548419",
+      "name": "Eamonn McCarron",
+      "club": "Wellington Phoenix FC",
+      "country": "New Zealand",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134697101",
+      "name": "Jayden Smith",
+      "club": "Wellington Phoenix FC",
+      "country": "New Zealand",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q130233006",
+      "name": "Basma Al-Shenaifi",
+      "club": "Al Nassr FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q130608084",
+      "name": "Maram Al-Yahya",
+      "club": "Al Qadsiah FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131328657",
+      "name": "Saba Al-Yahya",
+      "club": "Al Qadsiah FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134099978",
+      "name": "Fajar Sakkaf",
+      "club": "Al Hilal SFC (women)",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q125441270",
+      "name": "Layan Al-Yafei",
+      "club": "Al Ittihad FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141612733",
+      "name": "Q141612733",
+      "club": "Al-Shabab Football Club",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141493532",
+      "name": "Sabri Dahal",
+      "club": "Al Hilal SFC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q124104177",
+      "name": "Fatimah Mansour",
+      "club": "Al-Shabab Football Club",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q140028106",
+      "name": "Yasmim Cardozo",
+      "club": "Clube de Regatas do Flamengo",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134070771",
+      "name": "Ivan Molina",
+      "club": "Botafogo F.R.",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131624705",
+      "name": "Olivia Yoshi",
+      "club": "Nacional Atlético Clube",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q130737892",
+      "name": "Oliver Martins de Figueiredo",
+      "club": "S.C. Internacional",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q115332579",
+      "name": "Estevão",
+      "club": "Sociedade Esportiva Palmeiras",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496767",
+      "name": "Kauã Rocha",
+      "club": "Fortaleza E.C.",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q23927905",
+      "name": "Tomás Sierra",
+      "club": "Club Deportivo Universidad Católica",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q110549800",
+      "name": "Jordhy Thompson",
+      "club": "Club Social y Deportivo Colo-Colo",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q123591430",
+      "name": "Maximiliano Gutiérrez",
+      "club": "Club Deportivo Huachipato",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q110805295",
+      "name": "Darío Yutronic",
+      "club": "Club Universidad de Chile",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q118352058",
+      "name": "Bruno Betancor",
+      "club": "Everton de Viña del Mar",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q73430428",
+      "name": "Paz González",
+      "club": "Club Deportivo Universidad Católica Femenino",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q125428019",
+      "name": "David Retamal",
+      "club": "Club Universidad de Chile",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136192529",
+      "name": "Éder Smic Valencia",
+      "club": "German Football Academy Popayan",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134119875",
+      "name": "Jhon Sevillano",
+      "club": "Atlético Nacional",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q125884032",
+      "name": "Luisa Agudelo",
+      "club": "Q16629926",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138018885",
+      "name": "Royer Caicedo",
+      "club": "Atlético Nacional",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131835212",
+      "name": "Sintia Cabezas",
+      "club": "América de Cali Femenino",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136222207",
+      "name": "Ricardo Caleño",
+      "club": "Q130341254",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131620811",
+      "name": "Oliver Lopez",
+      "club": "América de Quito",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141495994",
+      "name": "Robiño Quiñónez",
+      "club": "Sociedad Deportiva Aucas",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496717",
+      "name": "Andrés Rodríguez",
+      "club": "Universidad Católica del Ecuador",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q127502468",
+      "name": "Justin Cornejo",
+      "club": "Barcelona S.C.",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141494209",
+      "name": "Eric Valencia",
+      "club": "Universidad Católica del Ecuador",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q120727286",
+      "name": "Jeremy Batioja",
+      "club": "Sociedad Deportiva Aucas",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    }
+  ],
+  "technicalUnresolved": [
+    {
+      "stage": "discovery",
+      "countries": [
+        "Belgium",
+        "Netherlands",
+        "France",
+        "Germany"
+      ],
+      "errorType": "TimeoutError",
+      "error": "The read operation timed out"
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138856529",
+      "name": "Esad Deniz",
+      "club": "Juventus F.C. Next Gen",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136872636",
+      "name": "Giulia Galli",
+      "club": "A.S. Roma Women",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496763",
+      "name": "Noé Maël Tagne",
+      "club": "Hellas Verona FC",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496735",
+      "name": "Danilo Busiello",
+      "club": "Empoli FC",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141569137",
+      "name": "Q141569137",
+      "club": "Santarcangelo Calcio",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496761",
+      "name": "Pietro Arnaboldi",
+      "club": "Modena F.C.",
+      "country": "Italy",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135409315",
+      "name": "Oliver Odell",
+      "club": "Q20053389",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141271456",
+      "name": "Vlad",
+      "club": "F.C. Paços de Ferreira",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135946325",
+      "name": "Q135946325",
+      "club": "S.C. Braga",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136465151",
+      "name": "Thaís Lima",
+      "club": "S.L. Benfica (women)",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141961938",
+      "name": "João Trovisco",
+      "club": "S.C. Braga",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135409294",
+      "name": "Oliver Guerreiro",
+      "club": "Imortal DC",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q135101604",
+      "name": "Tommy Marqués",
+      "club": "S.C. Braga",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496732",
+      "name": "Bernardo Conde",
+      "club": "AVS Futebol SAD",
+      "country": "Portugal",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141223817",
+      "name": "Mayssa Baha",
+      "club": "FC Barcelona B",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141223758",
+      "name": "Carolina Ferrera",
+      "club": "FC Barcelona B",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141242466",
+      "name": "Elena Vizuete",
+      "club": "FC Barcelona B",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141903036",
+      "name": "Q141903036",
+      "club": "Deportivo de La Coruña Women",
+      "country": "Spain",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136334543",
+      "name": "Sujit Singh",
+      "club": "Mohammedan Sporting Club",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q96094181",
+      "name": "Bikash Yumnam",
+      "club": "Indian Arrows",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q59656505",
+      "name": "Gurkirat Singh",
+      "club": "Indian Arrows",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q85690498",
+      "name": "Alfred Lalroutsang",
+      "club": "NorthEast United FC",
+      "country": "India",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141708901",
+      "name": "Kou Kadowaki",
+      "club": "Nippon TV Tokyo Verdy Beleza",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134396766",
+      "name": "Runa Sumiya",
+      "club": "JEF United Chiba Ladies",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q140366344",
+      "name": "Arisu Ota",
+      "club": "INAC Kobe Leonessa",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q142075231",
+      "name": "Anthony Udemba Motosuna",
+      "club": "Kashima Antlers",
+      "country": "Japan",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141504542",
+      "name": "Shin Ji-seop",
+      "club": "FC Seoul",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126683866",
+      "name": "Yoon Do-young",
+      "club": "Daejeon Hana Citizen FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126684328",
+      "name": "Yang Min-hyuk",
+      "club": "Gangwon FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q139941124",
+      "name": "Uh Dam",
+      "club": "Bucheon FC 1995",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126684442",
+      "name": "Jin Tae-ho",
+      "club": "Jeonbuk Hyundai Motors FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q128580177",
+      "name": "Kim Yoo-sung",
+      "club": "Gangwon FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q117277515",
+      "name": "Kim Ji-soo",
+      "club": "Seongnam FC",
+      "country": "South Korea",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138308037",
+      "name": "Ali Aras Şenyurt",
+      "club": "Sarıyer G.K.",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138003324",
+      "name": "Mehmet Faruk Canpolat",
+      "club": "Çankaya FK",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136750215",
+      "name": "Yağız Akcan",
+      "club": "Nazilli Belediyespor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136750213",
+      "name": "Eren Mert Karadağ",
+      "club": "Nazilli Belediyespor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138106854",
+      "name": "Ahmet Akif İnci",
+      "club": "Esenler Erokspor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138003310",
+      "name": "Şahan Aslan",
+      "club": "Van Büyükşehir Belediyespor",
+      "country": "Turkey",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q126043751",
+      "name": "Mateo Apolonio Berruezo",
+      "club": "Deportivo Riestra",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q140078744",
+      "name": "Q140078744",
+      "club": "Club Atlético River Plate",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q137883472",
+      "name": "Giovanni Baroni",
+      "club": "Talleres de Córdoba",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q116046410",
+      "name": "Julieta Martínez",
+      "club": "Club Atlético Lanús women",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q116254155",
+      "name": "Constanza Jacquet",
+      "club": "Club Atlético Independiente Women",
+      "country": "Argentina",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136772396",
+      "name": "Willa Pearson",
+      "club": "Sydney FC",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q139881655",
+      "name": "Rubi Sullivan",
+      "club": "Sydney FC",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q132177890",
+      "name": "Amlani Tatu",
+      "club": "Adelaide United Football Club",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q139882170",
+      "name": "Georgia Ritchie",
+      "club": "Canberra United FC",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q133105064",
+      "name": "Lucas Herrington",
+      "club": "Australia men's national soccer team",
+      "country": "Australia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138000112",
+      "name": "Pia Vlok",
+      "club": "Central United F.C.",
+      "country": "New Zealand",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136548419",
+      "name": "Eamonn McCarron",
+      "club": "Wellington Phoenix FC",
+      "country": "New Zealand",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134697101",
+      "name": "Jayden Smith",
+      "club": "Wellington Phoenix FC",
+      "country": "New Zealand",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q130233006",
+      "name": "Basma Al-Shenaifi",
+      "club": "Al Nassr FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q130608084",
+      "name": "Maram Al-Yahya",
+      "club": "Al Qadsiah FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131328657",
+      "name": "Saba Al-Yahya",
+      "club": "Al Qadsiah FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134099978",
+      "name": "Fajar Sakkaf",
+      "club": "Al Hilal SFC (women)",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q125441270",
+      "name": "Layan Al-Yafei",
+      "club": "Al Ittihad FC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141612733",
+      "name": "Q141612733",
+      "club": "Al-Shabab Football Club",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": false,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141493532",
+      "name": "Sabri Dahal",
+      "club": "Al Hilal SFC",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q124104177",
+      "name": "Fatimah Mansour",
+      "club": "Al-Shabab Football Club",
+      "country": "Saudi Arabia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q140028106",
+      "name": "Yasmim Cardozo",
+      "club": "Clube de Regatas do Flamengo",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134070771",
+      "name": "Ivan Molina",
+      "club": "Botafogo F.R.",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131624705",
+      "name": "Olivia Yoshi",
+      "club": "Nacional Atlético Clube",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q130737892",
+      "name": "Oliver Martins de Figueiredo",
+      "club": "S.C. Internacional",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q115332579",
+      "name": "Estevão",
+      "club": "Sociedade Esportiva Palmeiras",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496767",
+      "name": "Kauã Rocha",
+      "club": "Fortaleza E.C.",
+      "country": "Brazil",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q23927905",
+      "name": "Tomás Sierra",
+      "club": "Club Deportivo Universidad Católica",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q110549800",
+      "name": "Jordhy Thompson",
+      "club": "Club Social y Deportivo Colo-Colo",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q123591430",
+      "name": "Maximiliano Gutiérrez",
+      "club": "Club Deportivo Huachipato",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q110805295",
+      "name": "Darío Yutronic",
+      "club": "Club Universidad de Chile",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q118352058",
+      "name": "Bruno Betancor",
+      "club": "Everton de Viña del Mar",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q73430428",
+      "name": "Paz González",
+      "club": "Club Deportivo Universidad Católica Femenino",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q125428019",
+      "name": "David Retamal",
+      "club": "Club Universidad de Chile",
+      "country": "Chile",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136192529",
+      "name": "Éder Smic Valencia",
+      "club": "German Football Academy Popayan",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q134119875",
+      "name": "Jhon Sevillano",
+      "club": "Atlético Nacional",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q125884032",
+      "name": "Luisa Agudelo",
+      "club": "Q16629926",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q138018885",
+      "name": "Royer Caicedo",
+      "club": "Atlético Nacional",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131835212",
+      "name": "Sintia Cabezas",
+      "club": "América de Cali Femenino",
+      "country": "Colombia",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q136222207",
+      "name": "Ricardo Caleño",
+      "club": "Q130341254",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": false
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q131620811",
+      "name": "Oliver Lopez",
+      "club": "América de Quito",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141495994",
+      "name": "Robiño Quiñónez",
+      "club": "Sociedad Deportiva Aucas",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141496717",
+      "name": "Andrés Rodríguez",
+      "club": "Universidad Católica del Ecuador",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q127502468",
+      "name": "Justin Cornejo",
+      "club": "Barcelona S.C.",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q141494209",
+      "name": "Eric Valencia",
+      "club": "Universidad Católica del Ecuador",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    },
+    {
+      "stage": "candidate_verification",
+      "candidateId": "Q120727286",
+      "name": "Jeremy Batioja",
+      "club": "Sociedad Deportiva Aucas",
+      "country": "Ecuador",
+      "errorType": "SourceTechnicalError",
+      "error": "Sofascore: HTTP Error 403: challenge",
+      "checks": {
+        "1_identity": true,
+        "2_age_13_23": true,
+        "3_current_club_wikidata": true,
+        "4_club_and_country": true,
+        "5_independent_player_profile": false,
+        "6_current_club_independent": false,
+        "7_essential_profile_fields_available": true
+      }
+    }
+  ],
+  "existingPlayersPreserved": true,
+  "unexpectedDeletions": false,
+  "jsonValid": true,
+  "writeVerification": "workflow_run sync-after-talent-finder-run",
+  "verificationPolicy": "Exactly 7 main controls; 5/7, 6/7 or 7/7 may pass; 4/7 or lower is rejected; hard contradictions block; minimum 2 independent public sources; technical source failures are runnerErrors, never player rejections; missing optional statistics never block approval."
+}
